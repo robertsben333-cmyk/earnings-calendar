@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-11-28T08:16:49+00:00",
+  "generated_at_utc": "2026-11-29T07:49:59+00:00",
   "source": "https://api.nasdaq.com/api/calendar/earnings",
-  "reference_date": "2026-11-28",
+  "reference_date": "2026-11-29",
   "next_trading_day": "2026-11-30",
   "summary": {
     "after_close_today": {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "count": 0,
       "tickers": [],
       "rows": []
