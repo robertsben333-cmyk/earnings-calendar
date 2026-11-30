@@ -1,101 +1,218 @@
 {
-  "generated_at_utc": "2026-11-29T07:49:59+00:00",
+  "generated_at_utc": "2026-11-30T08:51:23+00:00",
   "source": "https://api.nasdaq.com/api/calendar/earnings",
-  "reference_date": "2026-11-29",
-  "next_trading_day": "2026-11-30",
+  "reference_date": "2026-11-30",
+  "next_trading_day": "2026-12-01",
   "summary": {
     "after_close_today": {
-      "date": "2026-11-29",
-      "count": 0,
-      "tickers": [],
-      "rows": []
-    },
-    "before_open_next_trading_day": {
       "date": "2026-11-30",
-      "count": 4,
+      "count": 5,
       "tickers": [
-        "CHA",
-        "HMR",
-        "BOSC",
-        "PWRL"
+        "RBRK",
+        "NNE",
+        "CANG",
+        "PXS",
+        "MOB"
       ],
       "rows": [
         {
-          "symbol": "CHA",
-          "name": "Chagee Holdings Limited",
-          "marketCap": "$2,054,520,960",
-          "epsForecast": "$0.33",
+          "symbol": "RBRK",
+          "name": "Rubrik, Inc.",
+          "marketCap": "$22,382,659,600",
+          "epsForecast": "($0.38)",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "NNE",
+          "name": "Nano Nuclear Energy Inc.",
+          "marketCap": "$475,497,088",
+          "epsForecast": "($0.31)",
           "fiscalQuarterEnding": "Sep/2026"
         },
         {
-          "symbol": "HMR",
-          "name": "Heidmar Maritime Holdings Corp.",
-          "marketCap": "$71,380,320",
-          "epsForecast": "$0.04",
+          "symbol": "CANG",
+          "name": "Cango Inc.",
+          "marketCap": "$57,840,972",
+          "epsForecast": "($0.35)",
           "fiscalQuarterEnding": "Sep/2026"
         },
         {
-          "symbol": "BOSC",
-          "name": "B.O.S. Better Online Solutions",
-          "marketCap": "$30,851,370",
+          "symbol": "PXS",
+          "name": "Pyxis Tankers Inc.",
+          "marketCap": "$50,245,432",
           "epsForecast": "",
           "fiscalQuarterEnding": "Sep/2026"
         },
         {
-          "symbol": "PWRL",
-          "name": "Powerlaw Corp.",
-          "marketCap": "",
+          "symbol": "MOB",
+          "name": "Mobilicom Limited",
+          "marketCap": "$16,985,302",
+          "epsForecast": "",
+          "fiscalQuarterEnding": "Sep/2026"
+        }
+      ]
+    },
+    "before_open_next_trading_day": {
+      "date": "2026-12-01",
+      "count": 5,
+      "tickers": [
+        "CPRT",
+        "NIO",
+        "VSTS",
+        "CTRN",
+        "AMBR"
+      ],
+      "rows": [
+        {
+          "symbol": "CPRT",
+          "name": "Copart, Inc.",
+          "marketCap": "$30,723,326,000",
+          "epsForecast": "$0.40",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "NIO",
+          "name": "NIO Inc.",
+          "marketCap": "$6,740,244,500",
+          "epsForecast": "($0.03)",
+          "fiscalQuarterEnding": "Sep/2026"
+        },
+        {
+          "symbol": "VSTS",
+          "name": "Vestis Corporation",
+          "marketCap": "$1,948,039,940",
+          "epsForecast": "$0.17",
+          "fiscalQuarterEnding": "Sep/2026"
+        },
+        {
+          "symbol": "CTRN",
+          "name": "Citi Trends, Inc.",
+          "marketCap": "$354,593,280",
+          "epsForecast": "",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "AMBR",
+          "name": "Amber International Holding Limited",
+          "marketCap": "$60,741,544",
           "epsForecast": "",
           "fiscalQuarterEnding": "Sep/2026"
         }
       ]
     }
   },
-  "after_close": [],
-  "before_open": [
+  "after_close": [
     {
-      "lastYearRptDt": "11/28/2025",
-      "lastYearEPS": "$0.29",
-      "time": "time-pre-market",
-      "symbol": "CHA",
-      "name": "Chagee Holdings Limited",
-      "marketCap": "$2,054,520,960",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$0.33",
-      "noOfEsts": "2"
+      "lastYearRptDt": "12/04/2025",
+      "lastYearEPS": "($0.30)",
+      "time": "time-after-hours",
+      "symbol": "RBRK",
+      "name": "Rubrik, Inc.",
+      "marketCap": "$22,382,659,600",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "($0.38)",
+      "noOfEsts": "9"
     },
     {
-      "lastYearRptDt": "11/06/2025",
-      "lastYearEPS": "$0.03",
-      "time": "time-pre-market",
-      "symbol": "HMR",
-      "name": "Heidmar Maritime Holdings Corp.",
-      "marketCap": "$71,380,320",
+      "lastYearRptDt": "12/18/2025",
+      "lastYearEPS": "($0.19)",
+      "time": "time-after-hours",
+      "symbol": "NNE",
+      "name": "Nano Nuclear Energy Inc.",
+      "marketCap": "$475,497,088",
       "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$0.04",
+      "epsForecast": "($0.31)",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "12/01/2025",
+      "lastYearEPS": "$1.90",
+      "time": "time-after-hours",
+      "symbol": "CANG",
+      "name": "Cango Inc.",
+      "marketCap": "$57,840,972",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "($0.35)",
       "noOfEsts": "1"
     },
     {
       "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.10",
-      "time": "time-pre-market",
-      "symbol": "BOSC",
-      "name": "B.O.S. Better Online Solutions",
-      "marketCap": "$30,851,370",
+      "lastYearEPS": "$0.11",
+      "time": "time-after-hours",
+      "symbol": "PXS",
+      "name": "Pyxis Tankers Inc.",
+      "marketCap": "$50,245,432",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "9"
     },
     {
       "lastYearRptDt": "N/A",
       "lastYearEPS": "N/A",
-      "time": "time-pre-market",
-      "symbol": "PWRL",
-      "name": "Powerlaw Corp.",
-      "marketCap": "",
+      "time": "time-after-hours",
+      "symbol": "MOB",
+      "name": "Mobilicom Limited",
+      "marketCap": "$16,985,302",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "9"
+    }
+  ],
+  "before_open": [
+    {
+      "lastYearRptDt": "11/20/2025",
+      "lastYearEPS": "$0.41",
+      "time": "time-pre-market",
+      "symbol": "CPRT",
+      "name": "Copart, Inc.",
+      "marketCap": "$30,723,326,000",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.40",
+      "noOfEsts": "4"
+    },
+    {
+      "lastYearRptDt": "11/25/2025",
+      "lastYearEPS": "($0.21)",
+      "time": "time-pre-market",
+      "symbol": "NIO",
+      "name": "NIO Inc.",
+      "marketCap": "$6,740,244,500",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "($0.03)",
+      "noOfEsts": "1"
+    },
+    {
+      "lastYearRptDt": "12/01/2025",
+      "lastYearEPS": "$0.03",
+      "time": "time-pre-market",
+      "symbol": "VSTS",
+      "name": "Vestis Corporation",
+      "marketCap": "$1,948,039,940",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "$0.17",
+      "noOfEsts": "2"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "($0.88)",
+      "time": "time-pre-market",
+      "symbol": "CTRN",
+      "name": "Citi Trends, Inc.",
+      "marketCap": "$354,593,280",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "$0.03",
+      "time": "time-pre-market",
+      "symbol": "AMBR",
+      "name": "Amber International Holding Limited",
+      "marketCap": "$60,741,544",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
     }
   ]
 }
