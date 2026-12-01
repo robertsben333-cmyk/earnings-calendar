@@ -1,100 +1,212 @@
 {
-  "generated_at_utc": "2026-11-30T08:51:23+00:00",
+  "generated_at_utc": "2026-12-01T16:27:52+00:00",
   "source": "https://api.nasdaq.com/api/calendar/earnings",
-  "reference_date": "2026-11-30",
-  "next_trading_day": "2026-12-01",
+  "reference_date": "2026-12-01",
+  "next_trading_day": "2026-12-02",
   "summary": {
     "after_close_today": {
-      "date": "2026-11-30",
-      "count": 5,
+      "date": "2026-12-01",
+      "count": 14,
       "tickers": [
-        "RBRK",
-        "NNE",
-        "CANG",
-        "PXS",
-        "MOB"
+        "MRVL",
+        "OKTA",
+        "NTAP",
+        "MDB",
+        "TCOM",
+        "CRDO",
+        "HQY",
+        "GTLB",
+        "BOX",
+        "NCNO",
+        "ASAN",
+        "OOMA",
+        "CRNC",
+        "RGCO"
       ],
       "rows": [
         {
-          "symbol": "RBRK",
-          "name": "Rubrik, Inc.",
-          "marketCap": "$22,382,659,600",
-          "epsForecast": "($0.38)",
+          "symbol": "MRVL",
+          "name": "Marvell Technology, Inc.",
+          "marketCap": "$127,089,115,000",
+          "epsForecast": "$0.79",
           "fiscalQuarterEnding": "Oct/2026"
         },
         {
-          "symbol": "NNE",
-          "name": "Nano Nuclear Energy Inc.",
-          "marketCap": "$475,497,088",
-          "epsForecast": "($0.31)",
+          "symbol": "OKTA",
+          "name": "Okta, Inc.",
+          "marketCap": "$37,796,286,000",
+          "epsForecast": "$0.43",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "NTAP",
+          "name": "NetApp, Inc.",
+          "marketCap": "$33,234,096,100",
+          "epsForecast": "$2.14",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "MDB",
+          "name": "MongoDB, Inc.",
+          "marketCap": "$26,413,619,200",
+          "epsForecast": "$0.08",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "TCOM",
+          "name": "Trip.com Group Limited",
+          "marketCap": "$25,969,043,500",
+          "epsForecast": "$1.07",
           "fiscalQuarterEnding": "Sep/2026"
         },
         {
-          "symbol": "CANG",
-          "name": "Cango Inc.",
-          "marketCap": "$57,840,972",
-          "epsForecast": "($0.35)",
+          "symbol": "CRDO",
+          "name": "Credo Technology Group Holding Ltd",
+          "marketCap": "$22,635,049,000",
+          "epsForecast": "$1.03",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "HQY",
+          "name": "HealthEquity, Inc.",
+          "marketCap": "$7,827,348,500",
+          "epsForecast": "$0.96",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "GTLB",
+          "name": "GitLab Inc.",
+          "marketCap": "$7,700,252,200",
+          "epsForecast": "($0.09)",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "BOX",
+          "name": "Box, Inc.",
+          "marketCap": "$6,058,786,300",
+          "epsForecast": "$0.09",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "NCNO",
+          "name": "nCino, Inc.",
+          "marketCap": "$2,246,893,820",
+          "epsForecast": "$0.16",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "ASAN",
+          "name": "Asana, Inc.",
+          "marketCap": "$2,175,216,130",
+          "epsForecast": "($0.17)",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "OOMA",
+          "name": "Ooma, Inc.",
+          "marketCap": "$487,968,000",
+          "epsForecast": "$0.21",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "CRNC",
+          "name": "Cerence Inc.",
+          "marketCap": "$307,113,440",
+          "epsForecast": "$0.03",
           "fiscalQuarterEnding": "Sep/2026"
         },
         {
-          "symbol": "PXS",
-          "name": "Pyxis Tankers Inc.",
-          "marketCap": "$50,245,432",
-          "epsForecast": "",
-          "fiscalQuarterEnding": "Sep/2026"
-        },
-        {
-          "symbol": "MOB",
-          "name": "Mobilicom Limited",
-          "marketCap": "$16,985,302",
+          "symbol": "RGCO",
+          "name": "RGC Resources Inc.",
+          "marketCap": "$228,188,272",
           "epsForecast": "",
           "fiscalQuarterEnding": "Sep/2026"
         }
       ]
     },
     "before_open_next_trading_day": {
-      "date": "2026-12-01",
-      "count": 5,
+      "date": "2026-12-02",
+      "count": 10,
       "tickers": [
-        "CPRT",
-        "NIO",
-        "VSTS",
-        "CTRN",
-        "AMBR"
+        "BMO",
+        "BNS",
+        "DCI",
+        "M",
+        "VFS",
+        "SIG",
+        "CBRL",
+        "CXM",
+        "WDH",
+        "SY"
       ],
       "rows": [
         {
-          "symbol": "CPRT",
-          "name": "Copart, Inc.",
-          "marketCap": "$30,723,326,000",
-          "epsForecast": "$0.40",
+          "symbol": "BMO",
+          "name": "Bank Of Montreal",
+          "marketCap": "$110,520,353,000",
+          "epsForecast": "$2.66",
           "fiscalQuarterEnding": "Oct/2026"
         },
         {
-          "symbol": "NIO",
-          "name": "NIO Inc.",
-          "marketCap": "$6,740,244,500",
-          "epsForecast": "($0.03)",
-          "fiscalQuarterEnding": "Sep/2026"
+          "symbol": "BNS",
+          "name": "Bank of Nova Scotia (The)",
+          "marketCap": "$103,839,236,000",
+          "epsForecast": "$1.54",
+          "fiscalQuarterEnding": "Oct/2026"
         },
         {
-          "symbol": "VSTS",
-          "name": "Vestis Corporation",
-          "marketCap": "$1,948,039,940",
-          "epsForecast": "$0.17",
-          "fiscalQuarterEnding": "Sep/2026"
+          "symbol": "DCI",
+          "name": "Donaldson Company, Inc.",
+          "marketCap": "$9,767,746,600",
+          "epsForecast": "$0.97",
+          "fiscalQuarterEnding": "Oct/2026"
         },
         {
-          "symbol": "CTRN",
-          "name": "Citi Trends, Inc.",
-          "marketCap": "$354,593,280",
+          "symbol": "M",
+          "name": "Macy's Inc",
+          "marketCap": "$6,453,675,000",
+          "epsForecast": "($0.16)",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "VFS",
+          "name": "VinFast Auto Ltd.",
+          "marketCap": "$6,340,142,600",
           "epsForecast": "",
+          "fiscalQuarterEnding": "Sep/2026"
+        },
+        {
+          "symbol": "SIG",
+          "name": "Signet Jewelers Limited",
+          "marketCap": "$4,341,343,700",
+          "epsForecast": "$0.84",
           "fiscalQuarterEnding": "Oct/2026"
         },
         {
-          "symbol": "AMBR",
-          "name": "Amber International Holding Limited",
-          "marketCap": "$60,741,544",
+          "symbol": "CBRL",
+          "name": "Cracker Barrel Old Country Store, Inc.",
+          "marketCap": "$1,692,749,570",
+          "epsForecast": "$0",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "CXM",
+          "name": "Sprinklr, Inc.",
+          "marketCap": "$1,560,191,360",
+          "epsForecast": "$0.05",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "WDH",
+          "name": "Waterdrop Inc.",
+          "marketCap": "$362,894,976",
+          "epsForecast": "",
+          "fiscalQuarterEnding": "Sep/2026"
+        },
+        {
+          "symbol": "SY",
+          "name": "So-Young International Inc.",
+          "marketCap": "$190,574,128",
           "epsForecast": "",
           "fiscalQuarterEnding": "Sep/2026"
         }
@@ -103,116 +215,270 @@
   },
   "after_close": [
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "($0.30)",
+      "lastYearRptDt": "12/02/2025",
+      "lastYearEPS": "$0.62",
       "time": "time-after-hours",
-      "symbol": "RBRK",
-      "name": "Rubrik, Inc.",
-      "marketCap": "$22,382,659,600",
+      "symbol": "MRVL",
+      "name": "Marvell Technology, Inc.",
+      "marketCap": "$127,089,115,000",
       "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "($0.38)",
-      "noOfEsts": "9"
+      "epsForecast": "$0.79",
+      "noOfEsts": "12"
     },
     {
-      "lastYearRptDt": "12/18/2025",
-      "lastYearEPS": "($0.19)",
+      "lastYearRptDt": "12/02/2025",
+      "lastYearEPS": "$0.31",
       "time": "time-after-hours",
-      "symbol": "NNE",
-      "name": "Nano Nuclear Energy Inc.",
-      "marketCap": "$475,497,088",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "($0.31)",
-      "noOfEsts": "3"
+      "symbol": "OKTA",
+      "name": "Okta, Inc.",
+      "marketCap": "$37,796,286,000",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.43",
+      "noOfEsts": "10"
+    },
+    {
+      "lastYearRptDt": "11/25/2025",
+      "lastYearEPS": "$1.63",
+      "time": "time-after-hours",
+      "symbol": "NTAP",
+      "name": "NetApp, Inc.",
+      "marketCap": "$33,234,096,100",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$2.14",
+      "noOfEsts": "8"
     },
     {
       "lastYearRptDt": "12/01/2025",
-      "lastYearEPS": "$1.90",
+      "lastYearEPS": "($0.08)",
       "time": "time-after-hours",
-      "symbol": "CANG",
-      "name": "Cango Inc.",
-      "marketCap": "$57,840,972",
+      "symbol": "MDB",
+      "name": "MongoDB, Inc.",
+      "marketCap": "$26,413,619,200",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.08",
+      "noOfEsts": "9"
+    },
+    {
+      "lastYearRptDt": "11/17/2025",
+      "lastYearEPS": "$3.76",
+      "time": "time-after-hours",
+      "symbol": "TCOM",
+      "name": "Trip.com Group Limited",
+      "marketCap": "$25,969,043,500",
       "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "($0.35)",
+      "epsForecast": "$1.07",
+      "noOfEsts": "2"
+    },
+    {
+      "lastYearRptDt": "12/01/2025",
+      "lastYearEPS": "$0.44",
+      "time": "time-after-hours",
+      "symbol": "CRDO",
+      "name": "Credo Technology Group Holding Ltd",
+      "marketCap": "$22,635,049,000",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$1.03",
+      "noOfEsts": "6"
+    },
+    {
+      "lastYearRptDt": "12/03/2025",
+      "lastYearEPS": "$0.82",
+      "time": "time-after-hours",
+      "symbol": "HQY",
+      "name": "HealthEquity, Inc.",
+      "marketCap": "$7,827,348,500",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.96",
+      "noOfEsts": "4"
+    },
+    {
+      "lastYearRptDt": "12/02/2025",
+      "lastYearEPS": "N/A",
+      "time": "time-after-hours",
+      "symbol": "GTLB",
+      "name": "GitLab Inc.",
+      "marketCap": "$7,700,252,200",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "($0.09)",
+      "noOfEsts": "7"
+    },
+    {
+      "lastYearRptDt": "12/02/2025",
+      "lastYearEPS": "$0.02",
+      "time": "time-after-hours",
+      "symbol": "BOX",
+      "name": "Box, Inc.",
+      "marketCap": "$6,058,786,300",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.09",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "12/03/2025",
+      "lastYearEPS": "$0.17",
+      "time": "time-after-hours",
+      "symbol": "NCNO",
+      "name": "nCino, Inc.",
+      "marketCap": "$2,246,893,820",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.16",
+      "noOfEsts": "6"
+    },
+    {
+      "lastYearRptDt": "12/02/2025",
+      "lastYearEPS": "($0.16)",
+      "time": "time-after-hours",
+      "symbol": "ASAN",
+      "name": "Asana, Inc.",
+      "marketCap": "$2,175,216,130",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "($0.17)",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "12/08/2025",
+      "lastYearEPS": "$0.14",
+      "time": "time-after-hours",
+      "symbol": "OOMA",
+      "name": "Ooma, Inc.",
+      "marketCap": "$487,968,000",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.21",
+      "noOfEsts": "6"
+    },
+    {
+      "lastYearRptDt": "11/19/2025",
+      "lastYearEPS": "($0.11)",
+      "time": "time-after-hours",
+      "symbol": "CRNC",
+      "name": "Cerence Inc.",
+      "marketCap": "$307,113,440",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "$0.03",
       "noOfEsts": "1"
     },
     {
       "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.11",
+      "lastYearEPS": "($0.02)",
       "time": "time-after-hours",
-      "symbol": "PXS",
-      "name": "Pyxis Tankers Inc.",
-      "marketCap": "$50,245,432",
+      "symbol": "RGCO",
+      "name": "RGC Resources Inc.",
+      "marketCap": "$228,188,272",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "9"
-    },
-    {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "N/A",
-      "time": "time-after-hours",
-      "symbol": "MOB",
-      "name": "Mobilicom Limited",
-      "marketCap": "$16,985,302",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "9"
+      "noOfEsts": "3"
     }
   ],
   "before_open": [
     {
-      "lastYearRptDt": "11/20/2025",
-      "lastYearEPS": "$0.41",
+      "lastYearRptDt": "12/04/2025",
+      "lastYearEPS": "$2.36",
       "time": "time-pre-market",
-      "symbol": "CPRT",
-      "name": "Copart, Inc.",
-      "marketCap": "$30,723,326,000",
+      "symbol": "BMO",
+      "name": "Bank Of Montreal",
+      "marketCap": "$110,520,353,000",
       "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "$0.40",
+      "epsForecast": "$2.66",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "12/02/2025",
+      "lastYearEPS": "$1.39",
+      "time": "time-pre-market",
+      "symbol": "BNS",
+      "name": "Bank of Nova Scotia (The)",
+      "marketCap": "$103,839,236,000",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$1.54",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "12/04/2025",
+      "lastYearEPS": "$0.94",
+      "time": "time-pre-market",
+      "symbol": "DCI",
+      "name": "Donaldson Company, Inc.",
+      "marketCap": "$9,767,746,600",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.97",
+      "noOfEsts": "5"
+    },
+    {
+      "lastYearRptDt": "12/03/2025",
+      "lastYearEPS": "$0.09",
+      "time": "time-pre-market",
+      "symbol": "M",
+      "name": "Macy's Inc",
+      "marketCap": "$6,453,675,000",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "($0.16)",
       "noOfEsts": "4"
     },
     {
-      "lastYearRptDt": "11/25/2025",
-      "lastYearEPS": "($0.21)",
+      "lastYearRptDt": "11/21/2025",
+      "lastYearEPS": "($0.41)",
       "time": "time-pre-market",
-      "symbol": "NIO",
-      "name": "NIO Inc.",
-      "marketCap": "$6,740,244,500",
+      "symbol": "VFS",
+      "name": "VinFast Auto Ltd.",
+      "marketCap": "$6,340,142,600",
       "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "($0.03)",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
+    },
+    {
+      "lastYearRptDt": "12/02/2025",
+      "lastYearEPS": "$0.63",
+      "time": "time-pre-market",
+      "symbol": "SIG",
+      "name": "Signet Jewelers Limited",
+      "marketCap": "$4,341,343,700",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.84",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "($0.74)",
+      "time": "time-pre-market",
+      "symbol": "CBRL",
+      "name": "Cracker Barrel Old Country Store, Inc.",
+      "marketCap": "$1,692,749,570",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "12/03/2025",
+      "lastYearEPS": "$0.03",
+      "time": "time-pre-market",
+      "symbol": "CXM",
+      "name": "Sprinklr, Inc.",
+      "marketCap": "$1,560,191,360",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.05",
+      "noOfEsts": "4"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "$0.06",
+      "time": "time-pre-market",
+      "symbol": "WDH",
+      "name": "Waterdrop Inc.",
+      "marketCap": "$362,894,976",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
       "noOfEsts": "1"
     },
     {
-      "lastYearRptDt": "12/01/2025",
-      "lastYearEPS": "$0.03",
-      "time": "time-pre-market",
-      "symbol": "VSTS",
-      "name": "Vestis Corporation",
-      "marketCap": "$1,948,039,940",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$0.17",
-      "noOfEsts": "2"
-    },
-    {
       "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.88)",
+      "lastYearEPS": "($0.09)",
       "time": "time-pre-market",
-      "symbol": "CTRN",
-      "name": "Citi Trends, Inc.",
-      "marketCap": "$354,593,280",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "",
-      "noOfEsts": "3"
-    },
-    {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.03",
-      "time": "time-pre-market",
-      "symbol": "AMBR",
-      "name": "Amber International Holding Limited",
-      "marketCap": "$60,741,544",
+      "symbol": "SY",
+      "name": "So-Young International Inc.",
+      "marketCap": "$190,574,128",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "3"
+      "noOfEsts": "1"
     }
   ]
 }
