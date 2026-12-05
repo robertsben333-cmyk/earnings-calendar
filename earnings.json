@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-04T01:20:30+00:00",
+  "generated_at_utc": "2026-12-05T08:14:48+00:00",
   "source": "https://api.nasdaq.com/api/calendar/earnings",
-  "reference_date": "2026-12-04",
+  "reference_date": "2026-12-05",
   "next_trading_day": "2026-12-07",
   "summary": {
     "after_close_today": {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "count": 0,
       "tickers": [],
       "rows": []
@@ -20,7 +20,7 @@
         {
           "symbol": "MOMO",
           "name": "Hello Group Inc. ",
-          "marketCap": "$602,809,410",
+          "marketCap": "$593,944,580",
           "epsForecast": "",
           "fiscalQuarterEnding": "Sep/2026"
         }
@@ -35,7 +35,7 @@
       "time": "time-pre-market",
       "symbol": "MOMO",
       "name": "Hello Group Inc. ",
-      "marketCap": "$602,809,410",
+      "marketCap": "$593,944,580",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
