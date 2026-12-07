@@ -1,43 +1,388 @@
 {
-  "generated_at_utc": "2026-12-06T07:59:05+00:00",
+  "generated_at_utc": "2026-12-07T08:46:17+00:00",
   "source": "https://api.nasdaq.com/api/calendar/earnings",
-  "reference_date": "2026-12-06",
-  "next_trading_day": "2026-12-07",
+  "reference_date": "2026-12-07",
+  "next_trading_day": "2026-12-08",
   "summary": {
     "after_close_today": {
-      "date": "2026-12-06",
-      "count": 0,
-      "tickers": [],
-      "rows": []
-    },
-    "before_open_next_trading_day": {
       "date": "2026-12-07",
-      "count": 1,
+      "count": 2,
       "tickers": [
-        "MOMO"
+        "TOL",
+        "ODC"
       ],
       "rows": [
         {
-          "symbol": "MOMO",
-          "name": "Hello Group Inc. ",
-          "marketCap": "$593,944,580",
+          "symbol": "TOL",
+          "name": "Toll Brothers, Inc.",
+          "marketCap": "$13,265,481,700",
+          "epsForecast": "$4.88",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "ODC",
+          "name": "Oil-Dri Corporation Of America",
+          "marketCap": "$989,335,550",
           "epsForecast": "",
+          "fiscalQuarterEnding": "Oct/2026"
+        }
+      ]
+    },
+    "before_open_next_trading_day": {
+      "date": "2026-12-08",
+      "count": 17,
+      "tickers": [
+        "AZO",
+        "SUNB",
+        "SAIL",
+        "CNM",
+        "OLLI",
+        "ASO",
+        "KFY",
+        "THO",
+        "BRC",
+        "UNFI",
+        "WLY",
+        "WLYB",
+        "GIII",
+        "YEXT",
+        "DBI",
+        "ANTA",
+        "VERU"
+      ],
+      "rows": [
+        {
+          "symbol": "AZO",
+          "name": "AutoZone, Inc.",
+          "marketCap": "$50,803,556,000",
+          "epsForecast": "$36.06",
+          "fiscalQuarterEnding": "Nov/2026"
+        },
+        {
+          "symbol": "SUNB",
+          "name": "Sunbelt Rentals Holdings, Inc.",
+          "marketCap": "$34,682,499,000",
+          "epsForecast": "$1.16",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "SAIL",
+          "name": "SailPoint, Inc.",
+          "marketCap": "$15,677,233,200",
+          "epsForecast": "$0.08",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "CNM",
+          "name": "Core & Main, Inc.",
+          "marketCap": "$7,855,974,400",
+          "epsForecast": "$0.86",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "OLLI",
+          "name": "Ollie's Bargain Outlet Holdings, Inc.",
+          "marketCap": "$5,541,650,400",
+          "epsForecast": "$0.77",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "ASO",
+          "name": "Academy Sports and Outdoors, Inc.",
+          "marketCap": "$4,065,438,460",
+          "epsForecast": "$1.22",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "KFY",
+          "name": "Korn Ferry ",
+          "marketCap": "$3,940,240,130",
+          "epsForecast": "$1.36",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "THO",
+          "name": "Thor Industries, Inc.",
+          "marketCap": "$3,767,381,760",
+          "epsForecast": "$0.17",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "BRC",
+          "name": "Brady Corporation",
+          "marketCap": "$3,514,158,080",
+          "epsForecast": "",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "UNFI",
+          "name": "United Natural Foods, Inc.",
+          "marketCap": "$2,954,491,390",
+          "epsForecast": "$0.67",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "WLY",
+          "name": "John Wiley & Sons, Inc.",
+          "marketCap": "$2,374,720,770",
+          "epsForecast": "$1.24",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "WLYB",
+          "name": "John Wiley & Sons, Inc.",
+          "marketCap": "$2,374,720,770",
+          "epsForecast": "",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "GIII",
+          "name": "G-III Apparel Group, LTD.",
+          "marketCap": "$1,291,869,180",
+          "epsForecast": "$1.42",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "YEXT",
+          "name": "Yext, Inc.",
+          "marketCap": "$737,177,730",
+          "epsForecast": "$0.12",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "DBI",
+          "name": "Designer Brands Inc.",
+          "marketCap": "$225,454,208",
+          "epsForecast": "$0.27",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "ANTA",
+          "name": "Antalpha Platform Holding Company",
+          "marketCap": "$45,496,000",
+          "epsForecast": "$0.09",
+          "fiscalQuarterEnding": "Sep/2026"
+        },
+        {
+          "symbol": "VERU",
+          "name": "Veru Inc.",
+          "marketCap": "$34,953,156",
+          "epsForecast": "($0.34)",
           "fiscalQuarterEnding": "Sep/2026"
         }
       ]
     }
   },
-  "after_close": [],
-  "before_open": [
+  "after_close": [
+    {
+      "lastYearRptDt": "12/08/2025",
+      "lastYearEPS": "$4.58",
+      "time": "time-after-hours",
+      "symbol": "TOL",
+      "name": "Toll Brothers, Inc.",
+      "marketCap": "$13,265,481,700",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$4.88",
+      "noOfEsts": "7"
+    },
     {
       "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.29",
-      "time": "time-pre-market",
-      "symbol": "MOMO",
-      "name": "Hello Group Inc. ",
-      "marketCap": "$593,944,580",
-      "fiscalQuarterEnding": "Sep/2026",
+      "lastYearEPS": "$1.06",
+      "time": "time-after-hours",
+      "symbol": "ODC",
+      "name": "Oil-Dri Corporation Of America",
+      "marketCap": "$989,335,550",
+      "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
+      "noOfEsts": "N/A"
+    }
+  ],
+  "before_open": [
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "$31.04",
+      "time": "time-pre-market",
+      "symbol": "AZO",
+      "name": "AutoZone, Inc.",
+      "marketCap": "$50,803,556,000",
+      "fiscalQuarterEnding": "Nov/2026",
+      "epsForecast": "$36.06",
+      "noOfEsts": "10"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "N/A",
+      "time": "time-pre-market",
+      "symbol": "SUNB",
+      "name": "Sunbelt Rentals Holdings, Inc.",
+      "marketCap": "$34,682,499,000",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$1.16",
+      "noOfEsts": "N/A"
+    },
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "$0.08",
+      "time": "time-pre-market",
+      "symbol": "SAIL",
+      "name": "SailPoint, Inc.",
+      "marketCap": "$15,677,233,200",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.08",
+      "noOfEsts": "7"
+    },
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "$0.72",
+      "time": "time-pre-market",
+      "symbol": "CNM",
+      "name": "Core & Main, Inc.",
+      "marketCap": "$7,855,974,400",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.86",
+      "noOfEsts": "2"
+    },
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "$0.75",
+      "time": "time-pre-market",
+      "symbol": "OLLI",
+      "name": "Ollie's Bargain Outlet Holdings, Inc.",
+      "marketCap": "$5,541,650,400",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.77",
+      "noOfEsts": "5"
+    },
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "$1.03",
+      "time": "time-pre-market",
+      "symbol": "ASO",
+      "name": "Academy Sports and Outdoors, Inc.",
+      "marketCap": "$4,065,438,460",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$1.22",
+      "noOfEsts": "5"
+    },
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "$1.33",
+      "time": "time-pre-market",
+      "symbol": "KFY",
+      "name": "Korn Ferry ",
+      "marketCap": "$3,940,240,130",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$1.36",
+      "noOfEsts": "1"
+    },
+    {
+      "lastYearRptDt": "12/03/2025",
+      "lastYearEPS": "$0.41",
+      "time": "time-pre-market",
+      "symbol": "THO",
+      "name": "Thor Industries, Inc.",
+      "marketCap": "$3,767,381,760",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.17",
+      "noOfEsts": "6"
+    },
+    {
+      "lastYearRptDt": "11/17/2025",
+      "lastYearEPS": "$1.21",
+      "time": "time-pre-market",
+      "symbol": "BRC",
+      "name": "Brady Corporation",
+      "marketCap": "$3,514,158,080",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
+    },
+    {
+      "lastYearRptDt": "12/02/2025",
+      "lastYearEPS": "$0.56",
+      "time": "time-pre-market",
+      "symbol": "UNFI",
+      "name": "United Natural Foods, Inc.",
+      "marketCap": "$2,954,491,390",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.67",
+      "noOfEsts": "2"
+    },
+    {
+      "lastYearRptDt": "12/04/2025",
+      "lastYearEPS": "$1.10",
+      "time": "time-pre-market",
+      "symbol": "WLY",
+      "name": "John Wiley & Sons, Inc.",
+      "marketCap": "$2,374,720,770",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$1.24",
+      "noOfEsts": "1"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "$1.10",
+      "time": "time-pre-market",
+      "symbol": "WLYB",
+      "name": "John Wiley & Sons, Inc.",
+      "marketCap": "$2,374,720,770",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
+    },
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "$1.90",
+      "time": "time-pre-market",
+      "symbol": "GIII",
+      "name": "G-III Apparel Group, LTD.",
+      "marketCap": "$1,291,869,180",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$1.42",
+      "noOfEsts": "1"
+    },
+    {
+      "lastYearRptDt": "12/08/2025",
+      "lastYearEPS": "$0.06",
+      "time": "time-pre-market",
+      "symbol": "YEXT",
+      "name": "Yext, Inc.",
+      "marketCap": "$737,177,730",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.12",
+      "noOfEsts": "1"
+    },
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "$0.38",
+      "time": "time-pre-market",
+      "symbol": "DBI",
+      "name": "Designer Brands Inc.",
+      "marketCap": "$225,454,208",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.27",
+      "noOfEsts": "1"
+    },
+    {
+      "lastYearRptDt": "11/10/2025",
+      "lastYearEPS": "$0.28",
+      "time": "time-pre-market",
+      "symbol": "ANTA",
+      "name": "Antalpha Platform Holding Company",
+      "marketCap": "$45,496,000",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "$0.09",
+      "noOfEsts": "2"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "N/A",
+      "time": "time-pre-market",
+      "symbol": "VERU",
+      "name": "Veru Inc.",
+      "marketCap": "$34,953,156",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "($0.34)",
       "noOfEsts": "1"
     }
   ]
