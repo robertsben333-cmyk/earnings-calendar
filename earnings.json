@@ -1,179 +1,43 @@
 {
-  "generated_at_utc": "2026-12-10T14:44:05+00:00",
+  "generated_at_utc": "2026-12-11T15:34:29+00:00",
   "source": "https://api.nasdaq.com/api/calendar/earnings",
-  "reference_date": "2026-12-10",
-  "next_trading_day": "2026-12-11",
+  "reference_date": "2026-12-11",
+  "next_trading_day": "2026-12-14",
   "summary": {
     "after_close_today": {
-      "date": "2026-12-10",
-      "count": 7,
-      "tickers": [
-        "COST",
-        "PL",
-        "RH",
-        "MITK",
-        "SFIX",
-        "LAKE",
-        "CMTL"
-      ],
-      "rows": [
-        {
-          "symbol": "COST",
-          "name": "Costco Wholesale Corporation",
-          "marketCap": "$479,133,598,000",
-          "epsForecast": "$4.92",
-          "fiscalQuarterEnding": "Nov/2026"
-        },
-        {
-          "symbol": "PL",
-          "name": "Planet Labs PBC",
-          "marketCap": "$4,300,683,300",
-          "epsForecast": "($0.08)",
-          "fiscalQuarterEnding": "Oct/2026"
-        },
-        {
-          "symbol": "RH",
-          "name": "RH",
-          "marketCap": "$1,701,901,700",
-          "epsForecast": "$0.67",
-          "fiscalQuarterEnding": "Oct/2026"
-        },
-        {
-          "symbol": "MITK",
-          "name": "Mitek Systems, Inc.",
-          "marketCap": "$848,751,870",
-          "epsForecast": "$0.11",
-          "fiscalQuarterEnding": "Sep/2026"
-        },
-        {
-          "symbol": "SFIX",
-          "name": "Stitch Fix, Inc.",
-          "marketCap": "$295,907,776",
-          "epsForecast": "($0.07)",
-          "fiscalQuarterEnding": "Oct/2026"
-        },
-        {
-          "symbol": "LAKE",
-          "name": "Lakeland Industries, Inc.",
-          "marketCap": "$85,310,264",
-          "epsForecast": "$0.09",
-          "fiscalQuarterEnding": "Oct/2026"
-        },
-        {
-          "symbol": "CMTL",
-          "name": "Comtech Telecommunications Corp.",
-          "marketCap": "$30,137,266",
-          "epsForecast": "($0.27)",
-          "fiscalQuarterEnding": "Oct/2026"
-        }
-      ]
+      "date": "2026-12-11",
+      "count": 0,
+      "tickers": [],
+      "rows": []
     },
     "before_open_next_trading_day": {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "count": 1,
       "tickers": [
-        "JOUT"
+        "ZDGE"
       ],
       "rows": [
         {
-          "symbol": "JOUT",
-          "name": "Johnson Outdoors Inc.",
-          "marketCap": "$465,192,544",
-          "epsForecast": "($0.79)",
-          "fiscalQuarterEnding": "Sep/2026"
+          "symbol": "ZDGE",
+          "name": "Zedge, Inc.",
+          "marketCap": "$38,341,288",
+          "epsForecast": "$0.02",
+          "fiscalQuarterEnding": "Oct/2026"
         }
       ]
     }
   },
-  "after_close": [
-    {
-      "lastYearRptDt": "12/11/2025",
-      "lastYearEPS": "$4.34",
-      "time": "time-after-hours",
-      "symbol": "COST",
-      "name": "Costco Wholesale Corporation",
-      "marketCap": "$479,133,598,000",
-      "fiscalQuarterEnding": "Nov/2026",
-      "epsForecast": "$4.92",
-      "noOfEsts": "11"
-    },
-    {
-      "lastYearRptDt": "12/10/2025",
-      "lastYearEPS": "($0.19)",
-      "time": "time-after-hours",
-      "symbol": "PL",
-      "name": "Planet Labs PBC",
-      "marketCap": "$4,300,683,300",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "($0.08)",
-      "noOfEsts": "3"
-    },
-    {
-      "lastYearRptDt": "12/11/2025",
-      "lastYearEPS": "$1.71",
-      "time": "time-after-hours",
-      "symbol": "RH",
-      "name": "RH",
-      "marketCap": "$1,701,901,700",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "$0.67",
-      "noOfEsts": "8"
-    },
-    {
-      "lastYearRptDt": "12/11/2025",
-      "lastYearEPS": "$0.18",
-      "time": "time-after-hours",
-      "symbol": "MITK",
-      "name": "Mitek Systems, Inc.",
-      "marketCap": "$848,751,870",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$0.11",
-      "noOfEsts": "3"
-    },
-    {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "($0.05)",
-      "time": "time-after-hours",
-      "symbol": "SFIX",
-      "name": "Stitch Fix, Inc.",
-      "marketCap": "$295,907,776",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "($0.07)",
-      "noOfEsts": "4"
-    },
-    {
-      "lastYearRptDt": "12/09/2025",
-      "lastYearEPS": "($0.70)",
-      "time": "time-after-hours",
-      "symbol": "LAKE",
-      "name": "Lakeland Industries, Inc.",
-      "marketCap": "$85,310,264",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "$0.09",
-      "noOfEsts": "1"
-    },
-    {
-      "lastYearRptDt": "12/11/2025",
-      "lastYearEPS": "($0.22)",
-      "time": "time-after-hours",
-      "symbol": "CMTL",
-      "name": "Comtech Telecommunications Corp.",
-      "marketCap": "$30,137,266",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "($0.27)",
-      "noOfEsts": "1"
-    }
-  ],
+  "after_close": [],
   "before_open": [
     {
       "lastYearRptDt": "12/12/2025",
-      "lastYearEPS": "($0.31)",
+      "lastYearEPS": "$0.07",
       "time": "time-pre-market",
-      "symbol": "JOUT",
-      "name": "Johnson Outdoors Inc.",
-      "marketCap": "$465,192,544",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "($0.79)",
+      "symbol": "ZDGE",
+      "name": "Zedge, Inc.",
+      "marketCap": "$38,341,288",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$0.02",
       "noOfEsts": "1"
     }
   ]
