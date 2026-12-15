@@ -1,237 +1,180 @@
 {
-  "generated_at_utc": "2026-12-14T14:43:02+00:00",
+  "generated_at_utc": "2026-12-15T19:45:22+00:00",
   "source": "https://api.nasdaq.com/api/calendar/earnings",
-  "reference_date": "2026-12-14",
-  "next_trading_day": "2026-12-15",
+  "reference_date": "2026-12-15",
+  "next_trading_day": "2026-12-16",
   "summary": {
     "after_close_today": {
-      "date": "2026-12-14",
-      "count": 8,
+      "date": "2026-12-15",
+      "count": 5,
       "tickers": [
-        "ORCL",
-        "ABVX",
-        "KMTS",
-        "PLAY",
-        "ELVA",
-        "CSBR",
-        "HYFT",
-        "ARKR"
+        "HEI",
+        "HEI.A",
+        "NDSN",
+        "WOR",
+        "GNSS"
       ],
       "rows": [
         {
-          "symbol": "ORCL",
-          "name": "Oracle Corporation",
-          "marketCap": "$293,846,680,000",
-          "epsForecast": "$1.56",
+          "symbol": "HEI",
+          "name": "Heico Corporation",
+          "marketCap": "$51,010,056,000",
+          "epsForecast": "$1.62",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "HEI.A",
+          "name": "Heico Corporation",
+          "marketCap": "$51,010,056,000",
+          "epsForecast": "",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "NDSN",
+          "name": "Nordson Corporation",
+          "marketCap": "$18,075,557,900",
+          "epsForecast": "$3.46",
+          "fiscalQuarterEnding": "Oct/2026"
+        },
+        {
+          "symbol": "WOR",
+          "name": "Worthington Enterprises, Inc.",
+          "marketCap": "$2,720,121,090",
+          "epsForecast": "$0.70",
           "fiscalQuarterEnding": "Nov/2026"
         },
         {
-          "symbol": "ABVX",
-          "name": "Abivax SA",
-          "marketCap": "$6,282,273,300",
-          "epsForecast": "($1.27)",
-          "fiscalQuarterEnding": "Sep/2026"
-        },
-        {
-          "symbol": "KMTS",
-          "name": "Kestra Medical Technologies, Ltd.",
-          "marketCap": "$1,620,080,770",
-          "epsForecast": "($0.61)",
-          "fiscalQuarterEnding": "Oct/2026"
-        },
-        {
-          "symbol": "PLAY",
-          "name": "Dave & Buster's Entertainment, Inc.",
-          "marketCap": "$190,175,312",
-          "epsForecast": "($1.50)",
-          "fiscalQuarterEnding": "Oct/2026"
-        },
-        {
-          "symbol": "ELVA",
-          "name": "Electrovaya Inc.",
-          "marketCap": "$164,255,296",
+          "symbol": "GNSS",
+          "name": "Genasys Inc.",
+          "marketCap": "$62,392,552",
           "epsForecast": "$0",
-          "fiscalQuarterEnding": "Sep/2026"
-        },
-        {
-          "symbol": "CSBR",
-          "name": "Champions Oncology, Inc.",
-          "marketCap": "$72,933,304",
-          "epsForecast": "",
-          "fiscalQuarterEnding": "Oct/2026"
-        },
-        {
-          "symbol": "HYFT",
-          "name": "MindWalk Holdings Corp.",
-          "marketCap": "$25,771,112",
-          "epsForecast": "($0.05)",
-          "fiscalQuarterEnding": "Oct/2026"
-        },
-        {
-          "symbol": "ARKR",
-          "name": "Ark Restaurants Corp.",
-          "marketCap": "$16,912,876",
-          "epsForecast": "",
           "fiscalQuarterEnding": "Sep/2026"
         }
       ]
     },
     "before_open_next_trading_day": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "count": 3,
       "tickers": [
-        "EH",
-        "VNCE",
-        "OGI"
+        "JBL",
+        "TTC",
+        "ABM"
       ],
       "rows": [
         {
-          "symbol": "EH",
-          "name": "EHang Holdings Limited",
-          "marketCap": "$205,540,928",
-          "epsForecast": "",
-          "fiscalQuarterEnding": "Sep/2026"
+          "symbol": "JBL",
+          "name": "Jabil Inc.",
+          "marketCap": "$23,963,770,900",
+          "epsForecast": "$3.54",
+          "fiscalQuarterEnding": "Nov/2026"
         },
         {
-          "symbol": "VNCE",
-          "name": "Vince Holding Corp.",
-          "marketCap": "$103,299,096",
-          "epsForecast": "$0.36",
+          "symbol": "TTC",
+          "name": "Toro Company (The)",
+          "marketCap": "$9,482,430,500",
+          "epsForecast": "$0.97",
           "fiscalQuarterEnding": "Oct/2026"
         },
         {
-          "symbol": "OGI",
-          "name": "Organigram Global Inc.",
-          "marketCap": "$81,347,888",
-          "epsForecast": "$0.05",
-          "fiscalQuarterEnding": "Sep/2026"
+          "symbol": "ABM",
+          "name": "ABM Industries Incorporated",
+          "marketCap": "$3,111,848,700",
+          "epsForecast": "$1.24",
+          "fiscalQuarterEnding": "Oct/2026"
         }
       ]
     }
   },
   "after_close": [
     {
-      "lastYearRptDt": "12/10/2025",
-      "lastYearEPS": "$1.95",
+      "lastYearRptDt": "12/18/2025",
+      "lastYearEPS": "$1.33",
       "time": "time-after-hours",
-      "symbol": "ORCL",
-      "name": "Oracle Corporation",
-      "marketCap": "$293,846,680,000",
-      "fiscalQuarterEnding": "Nov/2026",
-      "epsForecast": "$1.56",
-      "noOfEsts": "10"
-    },
-    {
-      "lastYearRptDt": "12/15/2025",
-      "lastYearEPS": "($2.45)",
-      "time": "time-after-hours",
-      "symbol": "ABVX",
-      "name": "Abivax SA",
-      "marketCap": "$6,282,273,300",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "($1.27)",
-      "noOfEsts": "2"
-    },
-    {
-      "lastYearRptDt": "12/11/2025",
-      "lastYearEPS": "($0.62)",
-      "time": "time-after-hours",
-      "symbol": "KMTS",
-      "name": "Kestra Medical Technologies, Ltd.",
-      "marketCap": "$1,620,080,770",
+      "symbol": "HEI",
+      "name": "Heico Corporation",
+      "marketCap": "$51,010,056,000",
       "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "($0.61)",
-      "noOfEsts": "5"
-    },
-    {
-      "lastYearRptDt": "12/09/2025",
-      "lastYearEPS": "($1.14)",
-      "time": "time-after-hours",
-      "symbol": "PLAY",
-      "name": "Dave & Buster's Entertainment, Inc.",
-      "marketCap": "$190,175,312",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "($1.50)",
-      "noOfEsts": "2"
-    },
-    {
-      "lastYearRptDt": "12/10/2025",
-      "lastYearEPS": "$0.06",
-      "time": "time-after-hours",
-      "symbol": "ELVA",
-      "name": "Electrovaya Inc.",
-      "marketCap": "$164,255,296",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$0",
-      "noOfEsts": "3"
+      "epsForecast": "$1.62",
+      "noOfEsts": "6"
     },
     {
       "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.02",
+      "lastYearEPS": "$1.33",
       "time": "time-after-hours",
-      "symbol": "CSBR",
-      "name": "Champions Oncology, Inc.",
-      "marketCap": "$72,933,304",
+      "symbol": "HEI.A",
+      "name": "Heico Corporation",
+      "marketCap": "$51,010,056,000",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
-      "noOfEsts": "2"
-    },
-    {
-      "lastYearRptDt": "12/15/2025",
-      "lastYearEPS": "($0.05)",
-      "time": "time-after-hours",
-      "symbol": "HYFT",
-      "name": "MindWalk Holdings Corp.",
-      "marketCap": "$25,771,112",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "($0.05)",
       "noOfEsts": "1"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.59)",
+      "lastYearRptDt": "12/10/2025",
+      "lastYearEPS": "$3.03",
       "time": "time-after-hours",
-      "symbol": "ARKR",
-      "name": "Ark Restaurants Corp.",
-      "marketCap": "$16,912,876",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
+      "symbol": "NDSN",
+      "name": "Nordson Corporation",
+      "marketCap": "$18,075,557,900",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$3.46",
+      "noOfEsts": "4"
+    },
+    {
+      "lastYearRptDt": "12/16/2025",
+      "lastYearEPS": "$0.65",
+      "time": "time-after-hours",
+      "symbol": "WOR",
+      "name": "Worthington Enterprises, Inc.",
+      "marketCap": "$2,720,121,090",
+      "fiscalQuarterEnding": "Nov/2026",
+      "epsForecast": "$0.70",
       "noOfEsts": "2"
+    },
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "($0.03)",
+      "time": "time-after-hours",
+      "symbol": "GNSS",
+      "name": "Genasys Inc.",
+      "marketCap": "$62,392,552",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "$0",
+      "noOfEsts": "1"
     }
   ],
   "before_open": [
     {
-      "lastYearRptDt": "11/26/2025",
-      "lastYearEPS": "($0.16)",
+      "lastYearRptDt": "12/17/2025",
+      "lastYearEPS": "$2.30",
       "time": "time-pre-market",
-      "symbol": "EH",
-      "name": "EHang Holdings Limited",
-      "marketCap": "$205,540,928",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "N/A"
+      "symbol": "JBL",
+      "name": "Jabil Inc.",
+      "marketCap": "$23,963,770,900",
+      "fiscalQuarterEnding": "Nov/2026",
+      "epsForecast": "$3.54",
+      "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "12/09/2025",
-      "lastYearEPS": "$0.21",
+      "lastYearRptDt": "12/17/2025",
+      "lastYearEPS": "$0.91",
       "time": "time-pre-market",
-      "symbol": "VNCE",
-      "name": "Vince Holding Corp.",
-      "marketCap": "$103,299,096",
+      "symbol": "TTC",
+      "name": "Toro Company (The)",
+      "marketCap": "$9,482,430,500",
       "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "$0.36",
-      "noOfEsts": "2"
+      "epsForecast": "$0.97",
+      "noOfEsts": "4"
     },
     {
-      "lastYearRptDt": "12/16/2025",
-      "lastYearEPS": "($0.20)",
+      "lastYearRptDt": "12/17/2025",
+      "lastYearEPS": "$0.88",
       "time": "time-pre-market",
-      "symbol": "OGI",
-      "name": "Organigram Global Inc.",
-      "marketCap": "$81,347,888",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$0.05",
-      "noOfEsts": "2"
+      "symbol": "ABM",
+      "name": "ABM Industries Incorporated",
+      "marketCap": "$3,111,848,700",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "$1.24",
+      "noOfEsts": "3"
     }
   ]
 }
